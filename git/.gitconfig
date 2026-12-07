@@ -1,0 +1,17 @@
+[user]
+	name = SuN
+	email = 206796850+suunnnnn@users.noreply.github.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
+[core]
+	autocrlf = input
+[alias]
+	lg = log --oneline --graph --decorate --all
+	last = log -1 --stat
+	undo = reset --soft HEAD~1
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
